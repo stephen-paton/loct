@@ -1,1 +1,1 @@
-@self variants := @.Enum.Variants(.[F], .[C], .[G], .[D], .[A], .[E], .[B]);
+@self variants := @.Type.Enum.Variants(.[F], .[C], .[G], .[D], .[A], .[E], .[B]);
