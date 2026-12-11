@@ -1,0 +1,1 @@
+@self backing_type := @Enum.BackingType(@.Int.Aliased.Auto);
