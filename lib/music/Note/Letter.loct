@@ -1,1 +1,1 @@
-@self Letter := @.Enum();
+@self Letter := @.Type();
