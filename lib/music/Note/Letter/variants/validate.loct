@@ -1,0 +1,3 @@
+@import lib.music.Note.Letter;
+
+@assert @.Enum.has_variants(Letter, .{.[F], .[C], .[G], .[D], .[A], .[E], .[B]});
